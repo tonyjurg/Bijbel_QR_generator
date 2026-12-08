@@ -1,6 +1,6 @@
 'use strict';
 const $ = id => document.getElementById(id);
-const EXAMPLE = 'Genesis 37:1-11\nPsalm 23:1\nJohannes 3:16\n1 Korintiërs 16:2';
+const EXAMPLE = 'Genesis 37:1-11\nPsalm 23:1\nJohannes 3:16\n1 Korintiërs 13';
 let worker, latest, submittedSettings, ready = false, busy = false, stale = false, objectUrls = [];
 function element(tag, text, cls) { const el = document.createElement(tag); if (text !== undefined) el.textContent = text; if (cls) el.className = cls; return el; }
 function showError(message) { $('error').textContent = message; $('error').hidden = false; }
