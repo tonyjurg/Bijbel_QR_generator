@@ -1,10 +1,10 @@
-# Bijbel QR-generator – JavaScript edition
+# Bijbel QR-generator – JavaScript enabled
 
 A fully static Dutch-language batch QR generator for Bible references and HTTP(S) URLs. All generation runs locally on the user's computer, inside the browser. No Python, Pyodide, server-side code, API keys, package installation, CDN or build step is needed. The QR encoder and ZIP library are bundled in `assets/vendor/`.
 
 ## Start locally
 
-Extract the complete ZIP (keep the directory structure) and open `index.html` in a recent Chrome, Edge, Firefox or Safari. The app uses standard JavaScript, Blob, CompressionStream, and other modern browser APIs. Local-file mode runs on the main thread with cooperative yielding between QR codes; the hosted version uses a Web Worker. Direct-file support depends on browser policies. If opening a local HTML file is blocked, use GitHub Pages or a local static HTTP server. The downloaded folder does not need internet for generating QR codes. Opening the destination links themselves normally requires internet.
+Extract the complete ZIP (keep the directory structure) and open `index.html` in a recent Chrome, Edge, Firefox or Safari browser. The app uses standard JavaScript, Blob, CompressionStream, and other modern browser APIs. Local-file mode runs on the main thread with cooperative yielding between QR codes; the hosted version uses a Web Worker. Direct-file support depends on browser policies. If opening a local HTML file is blocked, use GitHub Pages or a local static HTTP server. The downloaded folder does not need internet for generating QR codes. Opening the destination links themselves normally requires internet.
 
 ## Use
 
@@ -14,7 +14,6 @@ Enter one reference per line, for example:
 Genesis 37:1-11
 Psalm 23:1
 Johannes 3:16
-1 Korintiërs 16:2
 Eigen label | https://example.org
 ```
 
@@ -31,16 +30,9 @@ Translations: NBG51 (328), HSV (1990), BasisBijbel (1276). The default URL is `h
 
 Print at 100% scale if the requested physical dimensions matter. Verify printed QR codes with the intended device. The QR library uses byte mode, not mixed-mode segmentation, so size is optimized within that encoding mode, not necessarily the globally smallest QR symbol.
 
-## GitHub Pages
-
-1. Create a repository, e.g. `bible-qr-generator-js`.
-2. Upload the contents of this folder, including `.github/`, to `main`.
-3. Go to Settings → Pages → Build and deployment → Source → GitHub Actions.
-4. The bundled workflow runs tests, packages the static site and deploys it. The expected address for `tonyjurg/bible-qr-generator-js` is `https://tonyjurg.github.io/bible-qr-generator-js/`.
-
-The repository is not created or deployed by this ZIP. No external runtime requests are programmed into the application; the hosting provider still receives normal requests for the site assets. The hosted app is not an installable offline PWA; download the folder for offline use.
-
 ## Development
+
+This is the directory structure of this repository:
 
 ```text
 index.html                 Form and output layout
@@ -64,6 +56,10 @@ npm test
 The QR encoder is a bundled adaptation of the locally available `qrcode-terminal` 0.12.0 QRCode code; the version 15 H RS block table was corrected. JSZip is 3.10.1. See `THIRD_PARTY_NOTICES.md`. The package registry was not reachable during development, so newer versions and upstream security advisories were not checked. No independent security audit was performed. For maintenance, review upstream releases and retain the independent QR tests when upgrading.
 
 See `TEST_RESULTS.md` for executed tests and remaining verification limitations.
+
+## Responsible disclosure
+
+OpenAI Codex was used to assist in coding during the development of this tool.
 
 ## License, attribution and privacy
 
