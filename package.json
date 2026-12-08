@@ -1,0 +1,14 @@
+{
+  "name": "bible-qr-generator-js",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Static client-side Bible QR generator",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "check": "node --check assets/app.js && node --check assets/worker.js && node --check src/bible-references.js && node --check src/qr-generator.js && node --check assets/vendor/qrcode.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

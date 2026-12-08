@@ -1,0 +1,19 @@
+Bible QR Generator JS
+
+Copyright (c) 2026 Bible QR Generator JS contributors.
+Original application files are made available under the MIT License.
+Third-party code remains subject to its own licenses; see THIRD_PARTY_NOTICES.md
+and assets/vendor/licenses/.
+
+This product includes QRCode for JavaScript, copyright (c) 2009 Kazuhiko Arase,
+adapted from qrcode-terminal 0.12.0 (Apache-2.0 adaptation of MIT code).
+Local modifications: browser module wrapper and version 15 H Reed–Solomon block
+entry correction, [11,36,12,7,37,13].
+
+This product includes JSZip 3.10.1 (MIT option selected) and its bundled
+Pako, Lie, Immediate and setImmediate components. Their original notices
+are retained in assets/vendor/licenses/.
+
+QR Code is a registered trademark of DENSO WAVE INCORPORATED.
+No affiliation with or endorsement by DENSO WAVE, YouVersion or Bible publishers
+is claimed.

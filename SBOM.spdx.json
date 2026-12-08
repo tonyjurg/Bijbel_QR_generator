@@ -1,0 +1,210 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "Bible QR Generator JS runtime inventory",
+  "documentNamespace": "https://spdx.org/spdxdocs/bible-qr-generator-js-1.0.2-cedc722c-9e1b-45e2-b143-d4bc60e1f5ac",
+  "creationInfo": {
+    "created": "2026-12-08T10:07:23Z",
+    "creators": [
+      "Tool: local-runtime-license-inventory"
+    ]
+  },
+  "documentDescribes": [
+    "SPDXRef-App"
+  ],
+  "packages": [
+    {
+      "name": "bible-qr-generator-js",
+      "SPDXID": "SPDXRef-App",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "Copyright (c) 2026 Bible QR Generator JS contributors",
+      "versionInfo": "1.0.2"
+    },
+    {
+      "name": "QRCode for JavaScript",
+      "SPDXID": "SPDXRef-QRCode",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "homepage": "https://www.d-project.com/",
+      "comment": "Original upstream release number not established; source copyright 2009."
+    },
+    {
+      "name": "qrcode-terminal QRCode subset",
+      "SPDXID": "SPDXRef-Adapter",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0 AND MIT",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "0.12.0",
+      "homepage": "https://github.com/gtanner/qrcode-terminal",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/qrcode-terminal@0.12.0"
+        }
+      ],
+      "comment": "Only vendor/QRCode subset of the npm package, locally modified. Checksum is of distributed browser bundle, not npm tarball.",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ea72ca85577199908644c9c9d473e561a73b347967391ae5c869dd4e03251e2a"
+        }
+      ]
+    },
+    {
+      "name": "jszip",
+      "SPDXID": "SPDXRef-JSZip",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT OR GPL-3.0-or-later",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.10.1",
+      "homepage": "https://github.com/Stuk/jszip",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/jszip@3.10.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "acc7e41455a80765b5fd9c7ee1b8078a6d160bbbca455aeae854de65c947d59e"
+        }
+      ],
+      "comment": "Checksum is of the distributed minified browser bundle, not npm tarball."
+    },
+    {
+      "name": "pako",
+      "SPDXID": "SPDXRef-Pako",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT AND Zlib",
+      "licenseDeclared": "MIT AND Zlib",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.0.5",
+      "homepage": "https://github.com/nodeca/pako",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/pako@1.0.5"
+        }
+      ],
+      "comment": "Version from JSZip v3.10.1 upstream release lockfile; full source match not independently verified."
+    },
+    {
+      "name": "lie",
+      "SPDXID": "SPDXRef-Lie",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.3.0",
+      "homepage": "https://github.com/calvinmetcalf/lie",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lie@3.3.0"
+        }
+      ]
+    },
+    {
+      "name": "immediate",
+      "SPDXID": "SPDXRef-Immediate",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.0.6",
+      "homepage": "https://github.com/calvinmetcalf/immediate",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/immediate@3.0.6"
+        }
+      ]
+    },
+    {
+      "name": "setimmediate",
+      "SPDXID": "SPDXRef-SetImmediate",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.0.5",
+      "homepage": "https://github.com/YuzuJS/setImmediate",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/setimmediate@1.0.5"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-App"
+    },
+    {
+      "spdxElementId": "SPDXRef-App",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Adapter"
+    },
+    {
+      "spdxElementId": "SPDXRef-Adapter",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-QRCode"
+    },
+    {
+      "spdxElementId": "SPDXRef-App",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-JSZip"
+    },
+    {
+      "spdxElementId": "SPDXRef-JSZip",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Pako"
+    },
+    {
+      "spdxElementId": "SPDXRef-JSZip",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Lie"
+    },
+    {
+      "spdxElementId": "SPDXRef-JSZip",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Immediate"
+    },
+    {
+      "spdxElementId": "SPDXRef-JSZip",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-SetImmediate"
+    },
+    {
+      "spdxElementId": "SPDXRef-Lie",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Immediate"
+    }
+  ],
+  "comment": "Scope: distributed browser runtime. Node.js and GitHub Actions are external development/build tools. See THIRD_PARTY_NOTICES.md for provenance and limitations."
+}

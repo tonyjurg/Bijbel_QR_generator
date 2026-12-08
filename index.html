@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Genereer QR-codes voor Nederlandse Bijbelteksten en URL's, lokaal in je browser.">
+<title>Bijbel QR-generator</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/vendor/qrcode.js" defer></script>
+<script src="assets/vendor/jszip.min.js" defer></script>
+<script src="src/bible-references.js" defer></script>
+<script src="src/qr-generator.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap mast"><div class="mark" aria-hidden="true">▦</div><div><h1>Bijbel QR-generator</h1><p>Van tekstverwijzing naar scanbare QR-code</p></div><span class="tag">JavaScript · lokaal</span></div></header>
+<main class="wrap">
+<div class="intro"><p>Genereer een serie QR-codes voor Bijbelteksten of andere websites. Download PNG, SVG of één ZIP-bestand. De berekening gebeurt lokaal in je browser.</p><p id="status" role="status" aria-live="polite">JavaScript voorbereiden…</p><button id="retry" type="button" hidden>Opnieuw laden</button></div>
+<noscript>Schakel JavaScript in om QR-codes te genereren.</noscript>
+<form id="settings" class="panel">
+<div class="columns"><section><h2>1. Verwijzingen</h2><label for="references">Eén Bijbeltekst of URL per regel</label><textarea id="references" rows="9" spellcheck="false" maxlength="60000">Genesis 37:1-11
+Psalm 23:1
+Johannes 3:16</textarea>
+<p class="hint">Gebruik bijvoorbeeld <code>Johannes 3:16-18</code>, <code>JHN 3</code> of <code>Mijn label | https://example.org</code>. Maximaal 100 per batch. Regels die beginnen met # worden overgeslagen.</p>
+<div class="actions"><button type="button" id="example" class="secondary">Voorbeeld</button><button type="button" id="clear" class="secondary">Wissen</button><label class="upload secondary">TXT/CSV importeren<input id="import" type="file" accept=".txt,.csv,text/plain,text/csv"></label></div>
+<p class="hint">CSV: kolom <code>reference</code>, <code>verwijzing</code> of <code>url</code>; optioneel <code>label</code>. Komma of puntkomma als scheidingsteken.</p>
+</section><section><h2>2. Instellingen</h2>
+<label for="translation">Bijbelvertaling</label><select id="translation"><option value="NBG51">NBG 1951</option><option value="HSV">Herziene Statenvertaling</option><option value="BB">BasisBijbel</option></select>
+<label class="check"><input type="checkbox" id="language"> /nl toevoegen aan Bible.com-URL</label>
+<fieldset><legend>Foutcorrectie (ECC)</legend><div class="ecc">
+<label><input name="ecc" type="radio" value="L"><span>L<small>7%</small></span></label><label><input name="ecc" type="radio" value="M" checked><span>M<small>15%</small></span></label><label><input name="ecc" type="radio" value="Q"><span>Q<small>25%</small></span></label><label><input name="ecc" type="radio" value="H"><span>H<small>30%</small></span></label><label><input name="ecc" type="radio" value="AUTO"><span>Auto<small>compact</small></span></label></div><p class="hint">Auto: kleinste QR-versie, bij gelijke grootte de hoogste ECC. Percentages zijn benaderingen van herstelbare codewoorden.</p></fieldset>
+<div class="numbers"><label>Afdrukbreedte (mm)<input type="number" id="print-mm" min="10" max="100" value="25" required></label><label>Witte marge (modules)<input type="number" id="border" min="4" max="12" value="4" required></label><label>PNG pixels/module<input type="number" id="box-size" min="2" max="20" value="12" required></label></div>
+<fieldset><legend>Uitvoerformaat</legend><div class="actions"><label class="check"><input type="checkbox" id="png" checked> PNG</label><label class="check"><input type="checkbox" id="svg" checked> SVG</label></div></fieldset>
+<details><summary>Geavanceerd: eigen URL-template</summary><label for="template">Laat leeg voor Bible.com</label><input id="template" type="text" placeholder="https://example.org/{passage}"><p class="hint">Placeholders: {passage}, {book}, {chapter}, {verse}, {end}, {translation}, {id}, {lang}. Een eigen template moet {passage} of {book} bevatten. Controleer de bestemming zelf.</p></details>
+</section></div>
+<div class="form-bottom"><span id="count" class="hint"></span><button type="submit" id="generate" disabled>Genereer QR-codes</button></div>
+</form>
+<div id="error" class="error" role="alert" hidden></div>
+<section id="output" hidden>
+<div class="output-head"><div><h2>3. Resultaten</h2><p id="result-summary" class="hint"></p></div><div class="actions"><button id="zip" type="button">Download ZIP</button><button id="csv" class="secondary" type="button">CSV</button><button id="print" class="secondary" type="button">Afdrukken / PDF</button></div></div>
+<details class="panel comparison" open><summary>Vergelijking foutcorrectie – eerste URL</summary><div class="table-scroll"><table><thead><tr><th>ECC</th><th>QR-versie</th><th>Modules per zijde</th><th>Modulebreedte (mm)</th></tr></thead><tbody id="compare"></tbody></table></div></details>
+<div id="results" class="results"></div>
+<div id="print-sheet" aria-hidden="true"></div>
+</section>
+<footer><p>Controleer de doeltekst en test afgedrukte QR-codes op de werkelijke grootte. Versnummers worden syntactisch, niet inhoudelijk gevalideerd. Unicode-URL’s worden omgezet naar hun ASCII-URL-vorm. <a href="https://www.qrcode.com/en/about/error_correction.html" target="_blank" rel="noopener noreferrer">ECC-documentatie</a>.</p><p>Alle bibliotheken zijn meegeleverd. Geen externe pakketbronnen of QR-dienst; invoer en berekeningen blijven lokaal. Bij het openen van een link verlaat je deze pagina. <a href="licenses.html">Licenties en bronvermeldingen</a> · <a href="privacy.html">Privacyverklaring</a>.</p><p>QR Code is a registered trademark of DENSO WAVE INCORPORATED.</p></footer>
+</main></body></html>
