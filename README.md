@@ -65,11 +65,8 @@ The QR encoder is a bundled adaptation of the locally available `qrcode-terminal
 
 See `TEST_RESULTS.md` for executed tests and remaining verification limitations.
 
-
 ## License, attribution and privacy
 
 Original application files: MIT ([LICENSE](LICENSE), [NOTICE](NOTICE)). Bundled libraries retain their own licenses; JSZip is distributed under MIT. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [licenses](assets/vendor/licenses/) and [SBOM.spdx.json](SBOM.spdx.json). The deployed website includes accessible license and privacy pages. See [PRIVACY.md](PRIVACY.md) for the local-processing and GitHub Pages hosting disclosures.
 
 QR Code is a registered trademark of DENSO WAVE INCORPORATED.
-
-Before public deployment, confirm that the privacy notice describes your actual hosting and contact details, and review the dependency versions and applicable terms.
